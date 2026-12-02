@@ -1,0 +1,110 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8f1e8;
+    color: #332522;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+}
+
+.serif {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.script {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+}
+
+/* MENU */
+
+header {
+    background-color: #f8f1e8;
+}
+
+.nav-link {
+    color: #650d10;
+    transition: 0.3s;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: #b17c69;
+}
+
+.nav-link::after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 1px;
+    background-color: #650d10;
+    transition: width 0.3s;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* HABILIDADES */
+
+.skill {
+    border: 1px solid #a77b68;
+    color: #650d10;
+    padding: 14px 25px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background-color: #650d10;
+    color: #f8f1e8;
+}
+
+/* CONTATO */
+
+.contact-card {
+    border-bottom: 1px solid #d8c6b8;
+    padding: 15px 5px;
+}
+
+.contact-card a:hover {
+    color: #a77b68;
+}
+
+/* FOTOGRAFIAS */
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* ROLAGEM */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* SELEÇÃO DE TEXTO */
+
+::selection {
+    background-color: #650d10;
+    color: #f8f1e8;
+}
+
+/* CELULAR */
+
+@media (max-width: 640px) {
+    nav {
+        gap: 18px;
+    }
+
+    .nav-link {
+        font-size: 11px;
+    }
+}
